@@ -1,0 +1,7 @@
+1. Load the four files and check each one for problems before you analyze anything, such as repeated records, inconsistent labels and missing values. Fix what you find and note every decision you made.
+2. Decide which orders count as revenue and how to calculate revenue for an order. Write your definition down so anyone reading your work can follow it.
+3. Show how revenue changed month by month and compare 2025 with 2024. Call out any seasonal patterns.
+4. Break revenue down by product category and find the best-selling products. Look at how the category mix changes through the year.
+5. Compare categories on how often their orders are returned or canceled, and on average order value.
+6. Create at least three clear, labeled charts that support your main points.
+7. Finish with a one-page summary: three key findings and two recommendations for next year's plan.
